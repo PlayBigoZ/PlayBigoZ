@@ -124,9 +124,9 @@ Whether you're looking for custom maps, game assets or development solutions, fe
 
 <div align="center">
 
-  [![Contact Me](https://img.shields.io/badge/CONTACT_ME-22c55e?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:BigoZ@NoNick.it)
+  [![Contact Me](https://img.shields.io/badge/CONTACT_ME-22c55e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:BigoZ@NoNick.it)
 
-  **BigoZ@NoNick.it**
+  **[BigoZ@NoNick.it](mailto:BigoZ@NoNick.it)**
 
   <br>
 
