@@ -90,20 +90,6 @@ I'm the founder of **NoNick Store**, where I create high-quality assets, immersi
 
 ---
 
-## 📌 Featured Repositories
-
-<div align="center">
-
-| Repository | Category |
-| :--- | :--- |
-| [**bigoz_utils**](https://github.com/PlayBigoZ/bigoz_utils) | FiveM Utilities |
-| [**Map-Conflicts**](https://github.com/PlayBigoZ/Map-Conflicts) | Mapping Tools |
-| [**ResourceVersions**](https://github.com/PlayBigoZ/ResourceVersions) | Resource Management |
-
-</div>
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
