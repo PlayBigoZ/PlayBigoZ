@@ -11,7 +11,7 @@
 
   [![NoNick Store](https://img.shields.io/badge/NoNick%20Store-22c55e?style=for-the-badge&logo=shopify&logoColor=white)](https://store.nonick.it)
   [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@BigoZ)
-  [![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/ImBigoZ)
+  [![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://www.twitch.tv/PlayBigoZ)
   [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PlayBigoZ)
 
   ![Profile Views](https://komarev.com/ghpvc/?username=PlayBigoZ&color=22c55e&style=flat-square&label=PROFILE+VIEWS)
@@ -94,17 +94,11 @@ I'm the founder of **NoNick Store**, where I create high-quality assets, immersi
 
 <div align="center">
 
-  <a href="https://github.com/PlayBigoZ/bigoz_utils">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PlayBigoZ&repo=bigoz_utils&theme=transparent&title_color=22c55e&text_color=9ca3af&icon_color=22c55e&hide_border=true" />
-  </a>
-
-  <a href="https://github.com/PlayBigoZ/Map-Conflicts">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PlayBigoZ&repo=Map-Conflicts&theme=transparent&title_color=22c55e&text_color=9ca3af&icon_color=22c55e&hide_border=true" />
-  </a>
-
-  <a href="https://github.com/PlayBigoZ/ResourceVersions">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PlayBigoZ&repo=ResourceVersions&theme=transparent&title_color=22c55e&text_color=9ca3af&icon_color=22c55e&hide_border=true" />
-  </a>
+| Repository | Category |
+| :--- | :--- |
+| [**bigoz_utils**](https://github.com/PlayBigoZ/bigoz_utils) | FiveM Utilities |
+| [**Map-Conflicts**](https://github.com/PlayBigoZ/Map-Conflicts) | Mapping Tools |
+| [**ResourceVersions**](https://github.com/PlayBigoZ/ResourceVersions) | Resource Management |
 
 </div>
 
@@ -114,13 +108,13 @@ I'm the founder of **NoNick Store**, where I create high-quality assets, immersi
 
 <div align="center">
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=PlayBigoZ&show_icons=true&theme=transparent&hide_border=true&title_color=22c55e&icon_color=22c55e&text_color=9ca3af&rank_icon=github" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PlayBigoZ&theme=github_dark" alt="GitHub Statistics" />
 
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PlayBigoZ&layout=compact&theme=transparent&hide_border=true&title_color=22c55e&text_color=9ca3af" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PlayBigoZ&theme=github_dark" alt="Programming Languages" />
 
-  <br>
+  <br><br>
 
-  <img width="75%" src="https://streak-stats.demolab.com?user=PlayBigoZ&theme=dark&hide_border=true&background=00000000&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" />
+  <img width="75%" src="https://streak-stats.demolab.com?user=PlayBigoZ&theme=dark&hide_border=true&background=00000000&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" alt="GitHub Streak" />
 
 </div>
 
@@ -130,7 +124,7 @@ I'm the founder of **NoNick Store**, where I create high-quality assets, immersi
 
 <div align="center">
 
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=PlayBigoZ&bg_color=00000000&color=22c55e&line=22c55e&point=ffffff&area=true&hide_border=true" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PlayBigoZ&theme=github_dark" alt="Contribution Activity" />
 
 </div>
 
@@ -140,11 +134,13 @@ I'm the founder of **NoNick Store**, where I create high-quality assets, immersi
 
 I'm always interested in creative projects, collaborations and new challenges within the FiveM ecosystem.
 
-Whether you're looking for custom maps, game assets or development solutions, feel free to reach out through **NoNick Store**.
+Whether you're looking for custom maps, game assets or development solutions, feel free to reach out.
 
 <div align="center">
 
-  [![Contact](https://img.shields.io/badge/CONTACT_ME-22c55e?style=for-the-badge&logo=maildotru&logoColor=white)](https://store.nonick.it)
+  [![Contact Me](https://img.shields.io/badge/CONTACT_ME-22c55e?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:BigoZ@NoNick.it)
+
+  **BigoZ@NoNick.it**
 
   <br>
 
